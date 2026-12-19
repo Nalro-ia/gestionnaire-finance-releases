@@ -43,7 +43,7 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 | 💶 **Salaire** | Fiches de paie en PDF lues automatiquement, plusieurs à la fois : salaire de base et jour de paie déduits. Acompte, primes, 13e mois. Le jour de paie suit les week-ends et jours fériés. |
 | 🔁 **Prélèvements et revenus récurrents** | Retrouvés automatiquement dans tes relevés, puis inscrits tout seuls au bon jour ouvré (calendrier bancaire français), montant ajustable mois par mois. |
 | 🧾 **Opérations** | Saisie express d'une dépense (`Ctrl+D`), regroupement par jour, export CSV pour Excel. |
-| 📥 **Import de relevés** | Fichiers OFX, CSV ou relevés mensuels en PDF de ta banque, doublons écartés, catégories proposées automatiquement. |
+| 📥 **Import de relevés et de tableaux Excel** | Fichiers OFX, CSV ou relevés mensuels en PDF de ta banque, et tes anciens tableaux Excel (onglets et colonnes reconnus automatiquement). Doublons écartés, catégories proposées automatiquement. |
 | 👛 **Budget et enveloppes** | Ce que le salaire couvre, ce qui reste, l'argent mis de côté pour les projets. |
 | 🎯 **Épargne** | Livrets, fonds d'urgence et objectifs avec date cible et progression. |
 | 📈 **Investissements et patrimoine** | Répartition de tes placements, évolution du patrimoine total relevée chaque jour. |
