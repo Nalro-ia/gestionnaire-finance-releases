@@ -38,11 +38,12 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 
 | | |
 |---|---|
+| 🚀 **Démarrage en quelques minutes** | Au premier lancement, dépose tes dernières fiches de paie et tes derniers relevés : le logiciel remplit ton salaire, tes prélèvements et tes revenus réguliers. Tu vérifies tout avant l'ajout. |
 | 🧭 **Tableau de bord** | Solde, budget par jour jusqu'à la paie, avancement de la période, reste à vivre, ce qui sort encore avant la paie, répartition des dépenses. |
-| 💶 **Salaire** | Fiche de paie en PDF lue automatiquement, acompte, primes, 13e mois. Le jour de paie suit les week-ends et jours fériés. |
-| 🔁 **Prélèvements et revenus récurrents** | Inscrits tout seuls au bon jour ouvré (calendrier bancaire français), montant ajustable mois par mois. |
+| 💶 **Salaire** | Fiches de paie en PDF lues automatiquement, plusieurs à la fois : salaire de base et jour de paie déduits. Acompte, primes, 13e mois. Le jour de paie suit les week-ends et jours fériés. |
+| 🔁 **Prélèvements et revenus récurrents** | Retrouvés automatiquement dans tes relevés, puis inscrits tout seuls au bon jour ouvré (calendrier bancaire français), montant ajustable mois par mois. |
 | 🧾 **Opérations** | Saisie express d'une dépense (`Ctrl+D`), regroupement par jour, export CSV pour Excel. |
-| 📥 **Import de relevés** | Fichiers OFX ou CSV de ta banque, doublons écartés, catégories proposées automatiquement. |
+| 📥 **Import de relevés** | Fichiers OFX, CSV ou relevés mensuels en PDF de ta banque, doublons écartés, catégories proposées automatiquement. |
 | 👛 **Budget et enveloppes** | Ce que le salaire couvre, ce qui reste, l'argent mis de côté pour les projets. |
 | 🎯 **Épargne** | Livrets, fonds d'urgence et objectifs avec date cible et progression. |
 | 📈 **Investissements et patrimoine** | Répartition de tes placements, évolution du patrimoine total relevée chaque jour. |
