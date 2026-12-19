@@ -17,7 +17,7 @@ Budget et reste à vivre · Prévisions jusqu'à la paie · Patrimoine · Assist
 
 <a href="https://github.com/Nalro-ia/gestionnaire-finance-releases/raw/main/assets/demo.mp4"><img src="assets/apercu.gif" alt="Démonstration de Gestionnaire Finance" width="900"></a>
 
-<sub>Démonstration en accéléré : tableau de bord, patrimoine, budget, prélèvements du mois, saisie d'une dépense, marchés, prévisions, passage au thème clair. Toutes les données sont fictives.</sub>
+<sub>Démonstration en accéléré : l'assistant remplit le salaire et les prélèvements depuis des fiches de paie et des relevés, import d'un tableau Excel, patrimoine, budget, prévisions, passage au thème clair. Toutes les données et tous les documents sont fictifs.</sub>
 
 </div>
 
@@ -51,6 +51,23 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 | 🔮 **Prévisions** | Le solde mois par mois sur 3 mois à 2 ans. |
 | 🤖 **Argos, assistant IA local** | Répond sur tes chiffres en langage clair, avec un modèle qui tourne sur ton PC (Ollama). Rien ne part sur Internet. Argos explique, il ne conseille pas : ce n'est pas un conseiller en investissement. |
 | 🌗 **Thème sombre ou clair** | Ou celui de Windows, au choix dans les paramètres. |
+
+## Pas besoin de tout saisir
+
+Tu n'as pas à recopier tes comptes à la main. Donne au logiciel les documents que tu as déjà, il fait le travail, et **tu vérifies tout avant que quoi que ce soit soit ajouté**. Les fichiers sont lus sur ton PC : rien n'est envoyé sur Internet.
+
+- **Fiches de paie en PDF** : dépose les dernières, plusieurs d'un coup. Le salaire de base, le net versé et ton jour de paie sont déduits.
+- **Relevés de compte** (OFX, CSV ou relevé mensuel en PDF) : les prélèvements et les revenus qui reviennent chaque mois (loyer, électricité, abonnements, allocations…) sont repérés tout seuls.
+- **Tes tableaux Excel** (`.xlsx`) : tu tenais tes comptes dans Excel ? Les onglets et les colonnes (date, libellé, montant ou dépenses/recettes, catégorie) sont reconnus automatiquement ; tu corriges si besoin, les lignes de total sont écartées. Ton fichier n'est jamais modifié.
+
+L'assistant **Remplir automatiquement** te guide au premier lancement, et reste disponible ensuite dans les Paramètres.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/remplir-auto-dark.png" alt="Assistant Remplir automatiquement"><br><sub><b>Remplir automatiquement</b> : salaire et prélèvements trouvés dans tes documents</sub></td>
+<td width="50%"><img src="assets/import-excel-dark.png" alt="Import d'un tableau Excel"><br><sub><b>Import Excel</b> : onglets et colonnes reconnus, aperçu avant l'ajout</sub></td>
+</tr>
+</table>
 
 ## Aperçu
 
