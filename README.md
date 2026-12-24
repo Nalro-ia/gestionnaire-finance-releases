@@ -34,11 +34,24 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 <br><sub>Le tableau de bord, en thème sombre et en thème clair.</sub>
 </div>
 
-## Nouveautés de la 1.1.1
+## Nouveautés de la 1.2.0
 
-- **L'assistant s'appelle maintenant Abaque** (avant : Argos). Rien à refaire de ton côté : il garde ses réglages, et tes données ne changent pas.
+- **Tes 12 derniers mois d'un coup.** Choisis tous tes relevés de l'année et indique le solde affiché par ta banque : le logiciel ajoute les opérations qui manquent et retombe sur ce solde, **sans aucune connexion à ta banque**. Les doublons sont écartés, et tout peut s'annuler.
+- **Nouvel onglet Archives.** Dépose des années de fiches de paie, de relevés et de tableaux : tu vois les mois manquants, et les soldes sont contrôlés d'un relevé à l'autre. C'est un espace à part, qui ne change ni ton solde, ni ton budget, ni tes prévisions.
 
-### Déjà arrivé avec la 1.1.0
+<table>
+<tr>
+<td width="50%"><img src="assets/reprise-dark.png" alt="Reprise des 12 derniers mois"><br><sub><b>12 derniers mois</b> : les opérations manquantes sont trouvées, le solde rejoint celui de la banque</sub></td>
+<td width="50%"><img src="assets/archives-dark.png" alt="Archives"><br><sub><b>Archives</b> : mois présents ou manquants, points à vérifier</sub></td>
+</tr>
+</table>
+
+> [!TIP]
+> Chaque banque a sa propre mise en page : vérifie les montants lus avant de valider. Les documents scannés ou photographiés ne sont pas lus, le logiciel te le signale.
+
+### Déjà arrivé avec les versions 1.1
+
+- **L'assistant s'appelle Abaque** (avant : Argos).
 
 - **Plusieurs comptes bancaires**, avec les virements entre eux.
 - **Bilans par mois et par année**, comparés au mois précédent ou à l'année d'avant.
@@ -51,7 +64,7 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 - **Recherche et filtres** dans les opérations.
 
 > [!NOTE]
-> La 1.1.0 modifie la structure de la base. Une copie de secours est faite juste avant, et une version plus ancienne du logiciel ne peut plus ouvrir la base ensuite.
+> La 1.1.0 et la 1.2.0 modifient la structure de la base. Une copie de secours est faite juste avant la mise à jour, et une version plus ancienne du logiciel ne peut plus ouvrir la base ensuite.
 
 [Toutes les versions](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases)
 
@@ -66,6 +79,8 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 | 🧾 **Opérations** | Saisie express d'une dépense (`Ctrl+D`), recherche et filtres, partage entre plusieurs catégories, remboursements, justificatifs en photo ou en PDF, export CSV pour Excel. |
 | 🏦 **Plusieurs comptes** | Compte courant, compte joint… et les virements entre eux, sans les compter comme des dépenses. |
 | 📥 **Import de relevés et de tableaux Excel** | Fichiers OFX, CSV ou relevés mensuels en PDF de ta banque, et tes anciens tableaux Excel (onglets et colonnes reconnus automatiquement). Doublons écartés, catégories proposées automatiquement. |
+| 🗓️ **12 derniers mois** | Tous tes relevés de l'année en une fois, et un solde calé sur celui de ta banque, sans connexion. |
+| 🗄️ **Archives** | Des années de fiches de paie, de relevés et de tableaux électroniques, vérifiées à part : mois manquants, soldes, doublons. |
 | 👛 **Budget, plafonds et enveloppes** | Ce que le salaire couvre, ce qui reste, un plafond par catégorie, l'argent mis de côté pour les projets. Tu peux créer tes propres catégories. |
 | 📊 **Bilans** | Rentrées, dépenses et reste, par mois ou par année, avec la comparaison et les catégories qui montent ou qui baissent. |
 | 🎯 **Épargne** | Livrets, fonds d'urgence et objectifs avec date cible et progression. |
