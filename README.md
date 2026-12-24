@@ -34,6 +34,17 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 <br><sub>Le tableau de bord, en thème sombre et en thème clair.</sub>
 </div>
 
+## Nouveautés
+
+- **Imports plus sûrs et plus rapides** (1.0.15) : un relevé est enregistré en entier ou pas du tout, même si une erreur survient au milieu. Les très gros relevés OFX se lisent bien plus vite.
+- **Verrouillage renforcé** (1.0.15) : après une heure sans utilisation, la base se referme vraiment et le mot de passe est redemandé.
+- **Copie avant chaque changement de la base** (1.0.15) : si une nouvelle version doit modifier la structure de tes données, une copie vérifiée est faite d'abord.
+- **Copies de secours complètes** (1.0.14) : elles se restaurent sur un autre PC, avec ton mot de passe ou ta clé de récupération.
+- **Import de tableaux Excel** (1.0.13) : onglets et colonnes reconnus automatiquement.
+- **Remplir automatiquement** (1.0.11) : salaire et prélèvements retrouvés dans tes fiches de paie et tes relevés.
+
+[Toutes les versions](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases)
+
 ## Ce qu'il fait
 
 | | |
@@ -50,6 +61,7 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 | 🌍 **Marchés** | Grands indices et cryptos avec graphiques, équivalent en euros au taux de la BCE. |
 | 🔮 **Prévisions** | Le solde mois par mois sur 3 mois à 2 ans. |
 | 🤖 **Argos, assistant IA local** | Répond sur tes chiffres en langage clair, avec un modèle qui tourne sur ton PC (Ollama). Rien ne part sur Internet. Argos explique, il ne conseille pas : ce n'est pas un conseiller en investissement. |
+| 💾 **Copies de secours** | Une copie chiffrée par jour, à l'ouverture. Recopie possible sur une clé USB, un disque externe ou un dossier synchronisé, pour tout retrouver sur un autre PC. |
 | 🌗 **Thème sombre ou clair** | Ou celui de Windows, au choix dans les paramètres. |
 
 ## Pas besoin de tout saisir
@@ -101,11 +113,37 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 <br><sub>L'écran de connexion : ton mot de passe ouvre la base chiffrée, rien ne part sur Internet.</sub>
 </div>
 
-- **Base chiffrée** (SQLCipher, clé AES-256) : sans ton mot de passe, le fichier est illisible.
-- **Clé de récupération** donnée à la création, en cas d'oubli du mot de passe.
-- **Copies de secours automatiques**, chiffrées elles aussi, avec recopie possible sur une clé USB.
-- **Verrouillage automatique** après une heure sans utilisation.
-- **Aucun compte en ligne, aucun traceur.** Les seules connexions servent aux cours des marchés, aux taux de change et aux mises à jour. Elles n'envoient aucun de tes chiffres (détail ci-dessous).
+### Ton accès
+
+- **Base chiffrée** (SQLCipher, AES-256) : sans ton mot de passe ou ta clé de récupération, le fichier est illisible, même copié sur un autre ordinateur.
+- **Mot de passe jamais enregistré en clair.** Il est demandé à chaque ouverture du logiciel.
+- **Verrouillage automatique** après une heure sans utilisation : la base est refermée, pas seulement cachée.
+- **Clé de récupération** donnée à la création de l'accès, en cas d'oubli du mot de passe.
+
+> [!IMPORTANT]
+> Note ta clé de récupération et garde-la en lieu sûr. Si tu perds à la fois ton mot de passe et cette clé, **personne ne peut rouvrir tes données**, pas même l'auteur.
+
+### Tes copies de secours
+
+- **Automatiques** : une par jour à l'ouverture, les 30 dernières sont gardées. Tu peux aussi en créer une quand tu veux.
+- **Chiffrées et vérifiées** : chaque copie est relue en entier avant d'être gardée.
+- **Hors de ton PC, si tu le choisis** : clé USB, disque externe ou dossier synchronisé, à régler dans les Paramètres. C'est ce qui te protège d'une panne de disque.
+- **Restaurables sur un autre PC**, avec ton mot de passe ou ta clé de récupération : au premier lancement, choisis « J'ai déjà une copie de secours ». Chaque copie est faite de deux fichiers (`.db` et `.keys.json`) : garde bien les deux.
+
+### Des enregistrements protégés
+
+- **Imports tout ou rien** : si l'enregistrement d'un relevé échoue, rien n'est ajouté à moitié. Tu recommences, sans doublon ni tri à faire.
+- **Copie avant changement** : quand une nouvelle version modifie la structure de la base, une copie vérifiée est faite avant. Sans cette copie, la base n'est pas touchée.
+
+### Des mises à jour vérifiées
+
+- Chaque mise à jour est **signée**, et le logiciel contrôle la signature et le numéro de version avant de l'installer. Un fichier modifié est refusé.
+
+### Une IA qui reste chez toi
+
+- Argos n'utilise que des modèles installés sur ton PC. Les modèles « cloud » d'Ollama, qui enverraient tes questions sur Internet, sont **refusés**.
+
+**Aucun compte en ligne, aucun traceur.** Les seules connexions servent aux marchés (cours, actualité, taux de change), aux mises à jour et, si tu l'actives, à l'installation de l'IA. Elles n'envoient aucun de tes chiffres (détail ci-dessous).
 
 ## Confidentialité
 
@@ -142,7 +180,7 @@ Pas envie de tout remplir pour voir à quoi ça ressemble ? Clique sur **Découv
 2. Lance-le. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis **Exécuter quand même**. L'installeur n'a pas encore de certificat de signature payant.
 3. Choisis ton identifiant et ton mot de passe, puis note la clé de récupération. Tu peux aussi commencer par **Découvrir avec des données fictives**.
 
-Les **mises à jour arrivent ensuite automatiquement** dans le logiciel, avec une signature vérifiée.
+Les **mises à jour sont ensuite proposées** à l'ouverture du logiciel, avec une signature vérifiée. Tes données sont conservées.
 
 **Configuration :** Windows 10 ou 11, 64 bits. Argos est facultatif : au premier lancement, le logiciel propose d'installer l'IA locale et choisit un modèle adapté à ton PC.
 
