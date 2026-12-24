@@ -11,13 +11,13 @@ Budget et reste à vivre · Plusieurs comptes · Bilans · Patrimoine et crédit
 ![Données chiffrées](https://img.shields.io/badge/donn%C3%A9es-chiffr%C3%A9es%20AES--256-0f1728?style=flat-square)
 ![Hors ligne](https://img.shields.io/badge/compte%20en%20ligne-aucun-0f1728?style=flat-square)
 
-[**Télécharger pour Windows**](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases/latest) · [Voir la vidéo](https://github.com/Nalro-ia/gestionnaire-finance-releases/raw/main/assets/demo.mp4)
+[**Télécharger pour Windows**](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases/latest) · [Voir la vidéo (2 min, avec le son)](https://github.com/Nalro-ia/gestionnaire-finance-releases/raw/main/assets/demo.mp4)
 
 <br>
 
 <a href="https://github.com/Nalro-ia/gestionnaire-finance-releases/raw/main/assets/demo.mp4"><img src="assets/apercu.gif" alt="Démonstration de Gestionnaire Finance" width="900"></a>
 
-<sub>Démonstration en accéléré, filmée avec une version précédente : l'assistant remplit le salaire et les prélèvements depuis des fiches de paie et des relevés, import d'un tableau Excel, patrimoine, budget, prévisions, passage au thème clair. Toutes les données et tous les documents sont fictifs.</sub>
+<sub>Un aperçu en accéléré. La vidéo complète (2 min, commentée) fait le tour de tous les onglets. Toutes les données et tous les documents sont fictifs.</sub>
 
 </div>
 
@@ -34,7 +34,11 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 <br><sub>Le tableau de bord, en thème sombre et en thème clair.</sub>
 </div>
 
-## Nouveautés de la 1.1.0
+## Nouveautés de la 1.1.1
+
+- **L'assistant s'appelle maintenant Abaque** (avant : Argos). Rien à refaire de ton côté : il garde ses réglages, et tes données ne changent pas.
+
+### Déjà arrivé avec la 1.1.0
 
 - **Plusieurs comptes bancaires**, avec les virements entre eux.
 - **Bilans par mois et par année**, comparés au mois précédent ou à l'année d'avant.
@@ -69,7 +73,7 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 | 🏠 **Patrimoine et crédits** | Comptes, épargne, placements, logement et véhicule, moins ce qu'il reste à rembourser. Évolution relevée chaque jour. |
 | 🌍 **Marchés** | Grands indices et cryptos avec graphiques, équivalent en euros au taux de la BCE. |
 | 🔮 **Prévisions** | Le solde mois par mois sur 3 mois à 2 ans. |
-| 🤖 **Argos, assistant IA local** | Répond sur tes chiffres en langage clair, avec un modèle qui tourne sur ton PC (Ollama). Rien ne part sur Internet. Argos explique, il ne conseille pas : ce n'est pas un conseiller en investissement. |
+| 🤖 **Abaque, assistant IA local** | Répond sur tes chiffres en langage clair, avec un modèle qui tourne sur ton PC (Ollama). Rien ne part sur Internet. Abaque explique, il ne conseille pas : ce n'est pas un conseiller en investissement. |
 | 💾 **Copies de secours** | Une copie chiffrée par jour, à l'ouverture. Recopie possible sur une clé USB, un disque externe ou un dossier synchronisé, pour tout retrouver sur un autre PC. |
 | ↩️ **Annuler** | Une erreur ? `Ctrl+Z` revient sur tes dernières actions, et un import se retire en une fois. |
 | 🌗 **Thème sombre ou clair** | Ou celui de Windows, au choix dans les paramètres. |
@@ -96,7 +100,7 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 <table>
 <tr>
 <td width="50%"><img src="assets/patrimoine-dark.png" alt="Patrimoine"><br><sub><b>Patrimoine</b> : comptes, épargne, placements, biens et crédits</sub></td>
-<td width="50%"><img src="assets/budget-light.png" alt="Budget"><br><sub><b>Budget</b> : ce que couvre le salaire, plafonds par catégorie</sub></td>
+<td width="50%"><img src="assets/budget-dark.png" alt="Budget"><br><sub><b>Budget</b> : ce que couvre le salaire, plafonds par catégorie</sub></td>
 </tr>
 <tr>
 <td><img src="assets/bilans-dark.png" alt="Bilans"><br><sub><b>Bilans</b> : le mois ou l'année, comparés à avant</sub></td>
@@ -104,11 +108,11 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 </tr>
 <tr>
 <td><img src="assets/operations-dark.png" alt="Opérations"><br><sub><b>Opérations</b> : recherche, filtres, remboursements, justificatifs</sub></td>
-<td><img src="assets/previsions-light.png" alt="Prévisions"><br><sub><b>Prévisions</b> : le solde des prochains mois</sub></td>
+<td><img src="assets/previsions-dark.png" alt="Prévisions"><br><sub><b>Prévisions</b> : le solde des prochains mois</sub></td>
 </tr>
 <tr>
-<td><img src="assets/assistant-dark.png" alt="Argos"><br><sub><b>Argos</b> : le point sur le mois, calculé sur tes chiffres</sub></td>
-<td><img src="assets/epargne-light.png" alt="Épargne"><br><sub><b>Épargne</b> : objectifs et progression</sub></td>
+<td><img src="assets/assistant-dark.png" alt="Abaque"><br><sub><b>Abaque</b> : le point sur le mois, calculé sur tes chiffres</sub></td>
+<td><img src="assets/epargne-dark.png" alt="Épargne"><br><sub><b>Épargne</b> : objectifs et progression</sub></td>
 </tr>
 <tr>
 <td><img src="assets/marches-dark.png" alt="Marchés"><br><sub><b>Marchés</b> : indices, cryptos, équivalent en euros</sub></td>
@@ -156,13 +160,13 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 
 ### Une IA qui reste chez toi
 
-- Argos n'utilise que des modèles installés sur ton PC. Les modèles « cloud » d'Ollama, qui enverraient tes questions sur Internet, sont **refusés**.
+- Abaque n'utilise que des modèles installés sur ton PC. Les modèles « cloud » d'Ollama, qui enverraient tes questions sur Internet, sont **refusés**.
 
 **Aucun compte en ligne, aucun traceur.** Les seules connexions servent aux marchés (cours, actualité, taux de change), aux mises à jour et, si tu l'actives, à l'installation de l'IA. Elles n'envoient aucun de tes chiffres (détail ci-dessous).
 
 ## Confidentialité
 
-**L'auteur ne reçoit aucune donnée.** Pas de statistiques d'utilisation, pas de rapport de plantage, pas de compte : tes opérations, soldes, salaires et conversations avec Argos restent sur ton PC.
+**L'auteur ne reçoit aucune donnée.** Pas de statistiques d'utilisation, pas de rapport de plantage, pas de compte : tes opérations, soldes, salaires et conversations avec Abaque restent sur ton PC.
 
 Le logiciel contacte seulement les services ci-dessous. C'est ton ordinateur qui les appelle directement. Comme pour toute visite d'un site web, ils voient ton adresse IP, mais **aucune de tes données financières ne leur est envoyée**.
 
@@ -172,9 +176,9 @@ Le logiciel contacte seulement les services ci-dessous. C'est ton ordinateur qui
 | [Yahoo Finance](https://finance.yahoo.com) | Cours des indices et cryptos de l'onglet Marchés | Une liste fixe d'indices, identique pour tout le monde, **jamais tes placements** |
 | [Google News](https://news.google.com) | Titres de l'actualité économique pour le point marchés | Une recherche fixe, identique pour tout le monde |
 | [Frankfurter](https://frankfurter.dev) | Taux de change de la BCE | La liste des devises |
-| [Ollama](https://ollama.com) | Installer l'IA locale et ses modèles, si tu choisis d'activer Argos | Rien d'autre que le téléchargement |
+| [Ollama](https://ollama.com) | Installer l'IA locale et ses modèles, si tu choisis d'activer Abaque | Rien d'autre que le téléchargement |
 
-Ces services appliquent leurs propres règles de confidentialité. Si tu n'ouvres pas l'onglet Marchés et n'installes pas Argos, seule la recherche de mise à jour a lieu.
+Ces services appliquent leurs propres règles de confidentialité. Si tu n'ouvres pas l'onglet Marchés et n'installes pas Abaque, seule la recherche de mise à jour a lieu.
 
 ## Essayer avant de saisir tes chiffres
 
@@ -197,7 +201,7 @@ Pas envie de tout remplir pour voir à quoi ça ressemble ? Clique sur **Découv
 
 Les **mises à jour sont ensuite proposées** à l'ouverture du logiciel, avec une signature vérifiée. Tes données sont conservées.
 
-**Configuration :** Windows 10 ou 11, 64 bits. Argos est facultatif : au premier lancement, le logiciel propose d'installer l'IA locale et choisit un modèle adapté à ton PC.
+**Configuration :** Windows 10 ou 11, 64 bits. Abaque est facultatif : au premier lancement, le logiciel propose d'installer l'IA locale et choisit un modèle adapté à ton PC.
 
 ## Un avis, un problème ?
 
@@ -210,6 +214,7 @@ Les **mises à jour sont ensuite proposées** à l'ouverture du logiciel, avec u
 
 <div align="center">
 <sub>Captures et vidéo réalisées avec le mode démonstration du logiciel : toutes les données affichées sont fictives.<br>
+Voix de la vidéo : voix de synthèse <a href="https://huggingface.co/kyutai/tts-1.6b-en_fr">Kyutai TTS</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>).<br>
 Utilisation soumise à la licence acceptée à l'installation : usage personnel et familial, redistribution interdite sans l'accord de l'auteur.<br>
 © 2026 Nalro-ia. Tous droits réservés.</sub>
 </div>
