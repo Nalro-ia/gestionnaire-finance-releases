@@ -4,7 +4,7 @@
 
 **Tes finances personnelles, claires et 100 % sur ton ordinateur.**
 
-Budget et reste à vivre · Prévisions jusqu'à la paie · Patrimoine · Assistant IA local
+Budget et reste à vivre · Plusieurs comptes · Bilans · Patrimoine et crédits · Assistant IA local
 
 [![Dernière version](https://img.shields.io/github/v/release/Nalro-ia/gestionnaire-finance-releases?label=version&color=3dd68c&style=flat-square)](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases/latest)
 ![Windows 10 et 11](https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0f1728?style=flat-square)
@@ -17,7 +17,7 @@ Budget et reste à vivre · Prévisions jusqu'à la paie · Patrimoine · Assist
 
 <a href="https://github.com/Nalro-ia/gestionnaire-finance-releases/raw/main/assets/demo.mp4"><img src="assets/apercu.gif" alt="Démonstration de Gestionnaire Finance" width="900"></a>
 
-<sub>Démonstration en accéléré : l'assistant remplit le salaire et les prélèvements depuis des fiches de paie et des relevés, import d'un tableau Excel, patrimoine, budget, prévisions, passage au thème clair. Toutes les données et tous les documents sont fictifs.</sub>
+<sub>Démonstration en accéléré, filmée avec une version précédente : l'assistant remplit le salaire et les prélèvements depuis des fiches de paie et des relevés, import d'un tableau Excel, patrimoine, budget, prévisions, passage au thème clair. Toutes les données et tous les documents sont fictifs.</sub>
 
 </div>
 
@@ -34,14 +34,20 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 <br><sub>Le tableau de bord, en thème sombre et en thème clair.</sub>
 </div>
 
-## Nouveautés
+## Nouveautés de la 1.1.0
 
-- **Imports plus sûrs et plus rapides** (1.0.15) : un relevé est enregistré en entier ou pas du tout, même si une erreur survient au milieu. Les très gros relevés OFX se lisent bien plus vite.
-- **Verrouillage renforcé** (1.0.15) : après une heure sans utilisation, la base se referme vraiment et le mot de passe est redemandé.
-- **Copie avant chaque changement de la base** (1.0.15) : si une nouvelle version doit modifier la structure de tes données, une copie vérifiée est faite d'abord.
-- **Copies de secours complètes** (1.0.14) : elles se restaurent sur un autre PC, avec ton mot de passe ou ta clé de récupération.
-- **Import de tableaux Excel** (1.0.13) : onglets et colonnes reconnus automatiquement.
-- **Remplir automatiquement** (1.0.11) : salaire et prélèvements retrouvés dans tes fiches de paie et tes relevés.
+- **Plusieurs comptes bancaires**, avec les virements entre eux.
+- **Bilans par mois et par année**, comparés au mois précédent ou à l'année d'avant.
+- **Plafonds par catégorie** et catégories personnalisées, avec une alerte en cas de dépassement.
+- **Logement, véhicule et crédits en cours**, comptés dans le patrimoine.
+- **Gains et pertes** de tes placements, versements et retraits.
+- **Justificatifs** joints aux opérations : une photo de ticket ou une facture en PDF, chiffrée avec le reste.
+- **Dépenses partagées** entre plusieurs catégories, et **remboursements** reliés à leur dépense.
+- **Annulation** de tes dernières actions (`Ctrl+Z`), et d'un import entier, même plus tard.
+- **Recherche et filtres** dans les opérations.
+
+> [!NOTE]
+> La 1.1.0 modifie la structure de la base. Une copie de secours est faite juste avant, et une version plus ancienne du logiciel ne peut plus ouvrir la base ensuite.
 
 [Toutes les versions](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases)
 
@@ -53,15 +59,19 @@ Et il répond à la vraie question du quotidien : **combien puis-je encore dépe
 | 🧭 **Tableau de bord** | Solde, budget par jour jusqu'à la paie, avancement de la période, reste à vivre, ce qui sort encore avant la paie, répartition des dépenses. |
 | 💶 **Salaire** | Fiches de paie en PDF lues automatiquement, plusieurs à la fois : salaire de base et jour de paie déduits. Acompte, primes, 13e mois. Le jour de paie suit les week-ends et jours fériés. |
 | 🔁 **Prélèvements et revenus récurrents** | Retrouvés automatiquement dans tes relevés, puis inscrits tout seuls au bon jour ouvré (calendrier bancaire français), montant ajustable mois par mois. |
-| 🧾 **Opérations** | Saisie express d'une dépense (`Ctrl+D`), regroupement par jour, export CSV pour Excel. |
+| 🧾 **Opérations** | Saisie express d'une dépense (`Ctrl+D`), recherche et filtres, partage entre plusieurs catégories, remboursements, justificatifs en photo ou en PDF, export CSV pour Excel. |
+| 🏦 **Plusieurs comptes** | Compte courant, compte joint… et les virements entre eux, sans les compter comme des dépenses. |
 | 📥 **Import de relevés et de tableaux Excel** | Fichiers OFX, CSV ou relevés mensuels en PDF de ta banque, et tes anciens tableaux Excel (onglets et colonnes reconnus automatiquement). Doublons écartés, catégories proposées automatiquement. |
-| 👛 **Budget et enveloppes** | Ce que le salaire couvre, ce qui reste, l'argent mis de côté pour les projets. |
+| 👛 **Budget, plafonds et enveloppes** | Ce que le salaire couvre, ce qui reste, un plafond par catégorie, l'argent mis de côté pour les projets. Tu peux créer tes propres catégories. |
+| 📊 **Bilans** | Rentrées, dépenses et reste, par mois ou par année, avec la comparaison et les catégories qui montent ou qui baissent. |
 | 🎯 **Épargne** | Livrets, fonds d'urgence et objectifs avec date cible et progression. |
-| 📈 **Investissements et patrimoine** | Répartition de tes placements, évolution du patrimoine total relevée chaque jour. |
+| 📈 **Investissements** | Répartition de tes placements, versements, retraits, gains et pertes. |
+| 🏠 **Patrimoine et crédits** | Comptes, épargne, placements, logement et véhicule, moins ce qu'il reste à rembourser. Évolution relevée chaque jour. |
 | 🌍 **Marchés** | Grands indices et cryptos avec graphiques, équivalent en euros au taux de la BCE. |
 | 🔮 **Prévisions** | Le solde mois par mois sur 3 mois à 2 ans. |
 | 🤖 **Argos, assistant IA local** | Répond sur tes chiffres en langage clair, avec un modèle qui tourne sur ton PC (Ollama). Rien ne part sur Internet. Argos explique, il ne conseille pas : ce n'est pas un conseiller en investissement. |
 | 💾 **Copies de secours** | Une copie chiffrée par jour, à l'ouverture. Recopie possible sur une clé USB, un disque externe ou un dossier synchronisé, pour tout retrouver sur un autre PC. |
+| ↩️ **Annuler** | Une erreur ? `Ctrl+Z` revient sur tes dernières actions, et un import se retire en une fois. |
 | 🌗 **Thème sombre ou clair** | Ou celui de Windows, au choix dans les paramètres. |
 
 ## Pas besoin de tout saisir
@@ -85,11 +95,15 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 
 <table>
 <tr>
-<td width="50%"><img src="assets/patrimoine-dark.png" alt="Patrimoine"><br><sub><b>Patrimoine</b> : répartition et évolution</sub></td>
-<td width="50%"><img src="assets/budget-light.png" alt="Budget"><br><sub><b>Budget</b> : ce que couvre le salaire, ce qui reste</sub></td>
+<td width="50%"><img src="assets/patrimoine-dark.png" alt="Patrimoine"><br><sub><b>Patrimoine</b> : comptes, épargne, placements, biens et crédits</sub></td>
+<td width="50%"><img src="assets/budget-light.png" alt="Budget"><br><sub><b>Budget</b> : ce que couvre le salaire, plafonds par catégorie</sub></td>
 </tr>
 <tr>
-<td><img src="assets/operations-dark.png" alt="Opérations"><br><sub><b>Opérations</b> : jour par jour, catégories, export CSV</sub></td>
+<td><img src="assets/bilans-dark.png" alt="Bilans"><br><sub><b>Bilans</b> : le mois ou l'année, comparés à avant</sub></td>
+<td><img src="assets/saisie-light.png" alt="Saisie d'une dépense partagée avec un justificatif"><br><sub><b>Saisie</b> : dépense partagée entre deux catégories, facture jointe</sub></td>
+</tr>
+<tr>
+<td><img src="assets/operations-dark.png" alt="Opérations"><br><sub><b>Opérations</b> : recherche, filtres, remboursements, justificatifs</sub></td>
 <td><img src="assets/previsions-light.png" alt="Prévisions"><br><sub><b>Prévisions</b> : le solde des prochains mois</sub></td>
 </tr>
 <tr>
@@ -98,7 +112,7 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 </tr>
 <tr>
 <td><img src="assets/marches-dark.png" alt="Marchés"><br><sub><b>Marchés</b> : indices, cryptos, équivalent en euros</sub></td>
-<td><img src="assets/investissements-dark.png" alt="Investissements"><br><sub><b>Investissements</b> : répartition par support</sub></td>
+<td><img src="assets/investissements-dark.png" alt="Investissements"><br><sub><b>Investissements</b> : répartition, gains et pertes</sub></td>
 </tr>
 <tr>
 <td><img src="assets/prelevements-dark.png" alt="Prélèvements"><br><sub><b>Prélèvements</b> : le mois en un coup d'œil, prochaines échéances</sub></td>
@@ -132,6 +146,7 @@ L'assistant **Remplir automatiquement** te guide au premier lancement, et reste 
 
 ### Des enregistrements protégés
 
+- **Justificatifs chiffrés** : tes tickets et factures sont dans la base chiffrée et dans ses copies. Les données cachées des photos, comme le lieu de prise de vue, sont retirées.
 - **Imports tout ou rien** : si l'enregistrement d'un relevé échoue, rien n'est ajouté à moitié. Tu recommences, sans doublon ni tri à faire.
 - **Copie avant changement** : quand une nouvelle version modifie la structure de la base, une copie vérifiée est faite avant. Sans cette copie, la base n'est pas touchée.
 
